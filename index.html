@@ -1,0 +1,665 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#5e60cf" />
+  <meta name="description" content="Aerogenerador de eje vertical (VAWT) portátil, económico y desmontable. Energía auxiliar para emergencias, desastres y respaldo on-grid." />
+  <title>AeroGen | Aerogenerador VAWT Portátil</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index.css" />
+</head>
+
+<body>
+  <!-- Skip link (accesibilidad) -->
+  <a class="skip-link" href="#intro">Saltar al contenido</a>
+
+  <!-- Header / Nav -->
+  <header class="header" id="top">
+    <nav class="nav">
+      
+    <a class="brand" href="#intro">
+        <span class="brandLogo">
+        <img src="media/Logo.jpeg" alt="Logo AeroGen" />
+        </span>
+        <span class="brandText">
+        <strong>AeroGen</strong>
+        <em>VAWT Portátil</em>
+        </span>
+    </a>
+
+
+      <button class="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="navMenu" id="navMenu">
+        <a class="navLink active" href="#intro">Introducción</a>
+        <a class="navLink" href="#quienes">Quiénes somos</a>
+        <a class="navLink" href="#innovacion">Innovación</a>
+        <a class="navLink" href="#servicio">Servicio</a>
+        <a class="navLink" href="#trabajo">Nuestro trabajo</a>
+        <a class="navCta" href="#contacto">Contactar</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- HERO / INTRO -->
+  <main>
+    <section class="hero" id="intro">
+      <!-- Fondo video -->
+      <video class="heroVideo" autoplay muted loop playsinline preload="metadata" poster="media/x.jpeg" aria-hidden="true">
+        <!-- Reemplaza la ruta por tu video -->
+        <source src="media/hero-wind.mp4" type="video/mp4" />
+      </video>
+
+      <div class="heroOverlay" aria-hidden="true"></div>
+
+      <!-- blobs decorativos -->
+      <div class="blob blobA" aria-hidden="true"></div>
+      <div class="blob blobB" aria-hidden="true"></div>
+      <div class="gridGlow" aria-hidden="true"></div>
+
+      <div class="container heroGrid">
+        <div class="heroCopy reveal">
+          <div class="kicker">
+            <span class="pill">Portátil</span>
+            <span class="pill">Desmontable</span>
+            <span class="pill">Vientos bajos</span>
+          </div>
+
+          <h1 class="heroTitle">
+            Energía auxiliar <span class="gradText">cuando más la necesitas</span>
+          </h1>
+
+          <p class="heroLead">
+            Aerogenerador de eje vertical (VAWT) tipo Savonius: compacto, modular y diseñado para operar sin complicaciones,
+            incluso cuando el viento es suave o cambia de dirección. Ideal como respaldo para emergencias, desastres,
+            comunidades remotas u operación on‑grid. 
+          </p>
+
+          <div class="heroActions">
+            <a class="btn primary" href="#servicio">Ver cómo funciona</a>
+            <button class="btn ghost" data-open-modal="demoModal"> 
+              Ver demo en video
+            </button>
+          </div>
+
+          <div class="heroBadges">
+            <div class="badge">
+              <span class="badgeNum" data-count="50">0</span>
+              <span class="badgeTxt">W (Capacidad)</span>
+            </div>
+            <div class="badge">
+              <span class="badgeNum" data-count="12">0</span>
+              <span class="badgeTxt">V (Voltaje)</span>
+            </div>
+            <div class="badge">
+              <span class="badgeNum" data-count="0.8">0</span>
+              <span class="badgeTxt">m aprox. (Altura)</span>
+            </div>
+          </div>
+
+          <p class="microNote">
+            *Especificaciones referenciales de prototipo / propuesta: 50-60W – 12V y altura ~1m. 
+          </p>
+        </div>
+
+        <div class="heroVisual reveal" aria-label="Animación conceptual del aerogenerador">
+          <div class="cardGlass">
+            <div class="cardHead">
+              <div class="dot dotA"></div><div class="dot dotB"></div><div class="dot dotC"></div>
+              <span class="cardLabel">Vista conceptual (VAWT)</span>
+            </div>
+
+            <div class="turbineWrap">
+              <div class="turbine">
+                <div class="tower"></div>
+                <div class="rotor" aria-hidden="true">
+                  <div class="blade blade1"></div>
+                  <div class="blade blade2"></div>
+                  <div class="blade blade3"></div>
+                </div>
+                <div class="base"></div>
+                <div class="wind">
+                  <span></span><span></span><span></span>
+                </div>
+              </div>
+            </div>
+
+            <div class="miniGrid">
+              <div class="miniItem">
+                <strong>Sin orientación</strong>
+                <span>Capta viento en cualquier dirección</span>
+              </div>
+              <div class="miniItem">
+                <strong>Modular</strong>
+                <span>Desmontaje rápido y transporte fácil</span>
+              </div>
+              <div class="miniItem">
+                <strong>Silencioso</strong>
+                <span>Operación segura cerca de personas</span>
+              </div>
+              <div class="miniItem">
+                <strong>Auxiliar</strong>
+                <span>Para cargas esenciales y respaldo</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a class="scrollHint" href="#quienes" aria-label="Bajar a la siguiente sección">
+        <span>Desliza</span>
+        <i aria-hidden="true"></i>
+      </a>
+    </section>
+
+    <!-- QUIENES SOMOS -->
+    <section class="section" id="quienes">
+      <div class="container">
+        <div class="sectionHead reveal">
+          <h2>Quiénes somos</h2>
+          <p>
+            Un equipo enfocado en llevar energía limpia y práctica a escenarios donde la red eléctrica es frágil o inexistente:
+            respuesta a emergencias, zonas rurales y usuarios que requieren independencia energética en campo.
+          </p>
+        </div>
+
+        <div class="grid2">
+          <div class="featureCard reveal">
+            <h3>Nuestra misión</h3>
+            <p>
+              Diseñar un sistema eólico de pequeña escala que sea transportable, modular y desmontable, pensado para uso real:
+              respaldo, autonomía básica y operación simple sin necesidad de conocimientos avanzados.
+            </p>
+            <div class="tagRow">
+              <span class="tag">Empresarial</span>
+              <span class="tag">Resiliencia</span>
+              <span class="tag">Energía limpia</span>
+            </div>
+          </div>
+
+          <div class="featureCard reveal">
+            <h3>Nuestra visión</h3>
+            <p>
+              Convertir la independencia energética en algo tangible: soluciones compactas, accesibles y con mantenimiento sencillo,
+              con foco en practicidad, seguridad y disponibilidad en momentos críticos.
+            </p>
+            <div class="tagRow">
+              <span class="tag">Innovación</span>
+              <span class="tag">Impacto social</span>
+              <span class="tag">Accesibilidad</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="statsRow reveal">
+          <div class="stat">
+            <span class="statNum" data-count="3">0</span>
+            <span class="statLbl">segmentos clave</span>
+            <span class="statDesc">Rural, emergencia, outdoor</span>
+          </div>
+          <div class="stat">
+            <span class="statNum" data-count="30">0</span>
+            <span class="statLbl">% margen objetivo</span>
+            <span class="statDesc">viabilidad comercial</span>
+          </div>
+          <div class="stat">
+            <span class="statNum" data-count="5300">0</span>
+            <span class="statLbl">MXN (tope estimado)</span>
+            <span class="statDesc">rango de precio propuesto</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INNOVACION -->
+    <section class="section alt" id="innovacion">
+      <div class="container">
+        <div class="sectionHead reveal">
+          <h2>Innovación</h2>
+          <p>
+            Combinamos el rotor Savonius (VAWT) con un enfoque de portabilidad y fabricación modular para lograr un equipo compacto,
+            fácil de mover, ensamblar y utilizar como energía auxiliar.
+          </p>
+        </div>
+
+        <div class="cards3">
+          <article class="iconCard reveal">
+            <div class="iconBubble" aria-hidden="true">↻</div>
+            <h3>Viento desde cualquier dirección</h3>
+            <p>
+              Al ser de eje vertical, no requiere mecanismos complejos para orientarse al viento. Eso reduce fricción operativa:
+              instalar, conectar y usar.
+            </p>
+          </article>
+
+          <article class="iconCard reveal">
+            <div class="iconBubble" aria-hidden="true">▦</div>
+            <h3>Diseño modular desmontable</h3>
+            <p>
+              Concepto de dos módulos para facilitar transporte, almacenamiento y mantenimiento. Enfocado en practicidad de campo.
+            </p>
+          </article>
+
+          <article class="iconCard reveal">
+            <div class="iconBubble" aria-hidden="true">⚡</div>
+            <h3>Respaldo eléctrico esencial</h3>
+            <p>
+              Pensado para cargas de bajo consumo (iluminación, comunicación, power banks) y como complemento en escenarios on‑grid.
+            </p>
+          </article>
+        </div>
+
+        <div class="timeline reveal" aria-label="Línea de atributos técnicos">
+          <div class="tlItem">
+            <span class="tlDot" aria-hidden="true"></span>
+            <div class="tlBody">
+              <strong>Rotor</strong>
+              <span>VAWT Savonius · sin orientación</span>
+            </div>
+          </div>
+          <div class="tlItem">
+            <span class="tlDot" aria-hidden="true"></span>
+            <div class="tlBody">
+              <strong>Escala</strong>
+              <span>~1m de altura (referencial)</span>
+            </div>
+          </div>
+          <div class="tlItem">
+            <span class="tlDot" aria-hidden="true"></span>
+            <div class="tlBody">
+              <strong>Objetivo</strong>
+              <span>12V · 50W (propuesta)</span>
+            </div>
+          </div>
+          <div class="tlItem">
+            <span class="tlDot" aria-hidden="true"></span>
+            <div class="tlBody">
+              <strong>Enfoque</strong>
+              <span>Facilidad, seguridad y uso real</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="callout reveal">
+          <div>
+            <h3>Normatividad y seguridad</h3>
+            <p>
+              El desarrollo contempla lineamientos de instalaciones eléctricas de utilización (NOM‑001‑SEDE) como marco de seguridad
+              para sistemas de baja escala.
+            </p>
+          </div>
+          <a class="btn primary" href="#contacto">Solicitar ficha técnica</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICIO -->
+    <section class="section" id="servicio">
+      <div class="container">
+        <div class="sectionHead reveal">
+          <h2>Servicio</h2>
+          <p>
+            Pensado para que cualquier persona pueda desplegarlo rápido: configuración simple, guía breve y acompañamiento.
+            En emergencias, lo importante es recuperar energía y comunicación cuanto antes.
+          </p>
+        </div>
+
+        <div class="serviceGrid">
+          <div class="serviceSteps reveal">
+            <div class="step">
+              <span class="stepNum">01</span>
+              <div class="stepBody">
+                <strong>Diagnóstico de uso</strong>
+                <p>Definimos tu escenario: respaldo on‑grid, refugio temporal, campamento u operación rural.</p>
+              </div>
+            </div>
+            <div class="step">
+              <span class="stepNum">02</span>
+              <div class="stepBody">
+                <strong>Kit y configuración</strong>
+                <p>Selección de accesorios (batería, controlador, cables) según tus cargas esenciales.</p>
+              </div>
+            </div>
+            <div class="step">
+              <span class="stepNum">03</span>
+              <div class="stepBody">
+                <strong>Instalación guiada</strong>
+                <p>Ensamble modular y checklists rápidos: anclaje, conexión y pruebas de salida.</p>
+              </div>
+            </div>
+            <div class="step">
+              <span class="stepNum">04</span>
+              <div class="stepBody">
+                <strong>Soporte y mantenimiento</strong>
+                <p>Rutinas simples: inspección visual, limpieza y ajuste. Diseñado para bajo mantenimiento.</p>
+              </div>
+            </div>
+          </div>
+
+          <aside class="servicePanel reveal">
+            <h3>¿Qué puedes energizar?</h3>
+            <p class="muted">
+              En uso de respaldo, prioriza cargas esenciales de bajo consumo para extender autonomía.
+            </p>
+
+            <div class="chipGrid" aria-label="Ejemplos de cargas">
+              <span class="chip">Iluminación LED</span>
+              <span class="chip">Power banks</span>
+              <span class="chip">Radios / walkie-talkies</span>
+              <span class="chip">Teléfonos / USB</span>
+              <span class="chip">Laptops (según conversión)</span>
+              <span class="chip">Ventiladores pequeños</span>
+            </div>
+
+            <button class="btn ghost full" data-open-modal="calcModal">Simular cargas (demo)</button>
+            <p class="fine">
+              *Esta simulación es orientativa y no sustituye una ficha técnica final.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- NUESTRO TRABAJO -->
+    <section class="section alt" id="trabajo">
+      <div class="container">
+        <div class="sectionHead reveal">
+          <h2>Nuestro trabajo</h2>
+          <p>
+            Diseño, validación conceptual y propuesta de modelo: del problema real (apagones y desastres) a un producto compacto,
+            accesible y útil como energía auxiliar.
+          </p>
+        </div>
+
+        <div class="workCarousel reveal" aria-label="Galería de trabajo">
+          <div class="workTrack">
+            <article class="workCard">
+              <div class="workMedia mediaA" aria-hidden="true"></div>
+              <h3>Concepto modular</h3>
+              <p>Arquitectura desmontable para transporte y despliegue rápido.</p>
+              <span class="workMeta">Diseño · Portabilidad</span>
+            </article>
+
+            <article class="workCard">
+              <div class="workMedia mediaB" aria-hidden="true"></div>
+              <h3>Enfoque Savonius</h3>
+              <p>VAWT con operación simple: capta viento variable sin orientación.</p>
+              <span class="workMeta">Rotor · Vientos bajos</span>
+            </article>
+
+            <article class="workCard">
+              <div class="workMedia mediaC" aria-hidden="true"></div>
+              <h3>Escenarios reales</h3>
+              <p>Uso en emergencias, rural y actividades outdoor como respaldo eléctrico.</p>
+              <span class="workMeta">Impacto · Resiliencia</span>
+            </article>
+
+            <article class="workCard">
+              <div class="workMedia mediaD" aria-hidden="true"></div>
+              <h3>Viabilidad</h3>
+              <p>Rangos estimados y estrategia: e‑commerce, ferias y B2B (gobierno).</p>
+              <span class="workMeta">Modelo · Go‑to‑market</span>
+            </article>
+          </div>
+
+          <div class="carouselHint" aria-hidden="true">
+            <span>Desliza →</span>
+          </div>
+        </div>
+
+        <div class="ctaBand reveal" id="contacto">
+          <div class="ctaText">
+            <h3>¿Quieres una propuesta para tu caso?</h3>
+            <p>Comparte tu escenario (on‑grid, refugio, brigada, rural) y te enviamos un kit sugerido.</p>
+          </div>
+
+          <form class="ctaForm" onsubmit="return false;">
+            <label class="srOnly" for="email">Email</label>
+            <input id="email" type="email" placeholder="tu@email.com" autocomplete="email" required />
+            <button class="btn primary" type="submit">Enviar</button>
+          </form>
+        </div>
+
+        <footer class="footer">
+          <div class="footerGrid">
+            <div>
+              <div class="brand footerBrand">
+    <span class="brandLogo">
+    <img src="media/Logo.jpeg" alt="Logo AeroGen" />
+    </span>
+    <span class="brandText">
+    <strong>AeroGen</strong>
+    <em>Energía auxiliar, cuando importa</em>
+  </span>
+</div>
+              <p class="muted">
+                Solución compacta y modular para respaldo eléctrico en escenarios críticos.
+              </p>
+            </div>
+
+            <div class="footerLinks">
+              <a href="#intro">Inicio</a>
+              <a href="#quienes">Quiénes somos</a>
+              <a href="#innovacion">Innovación</a>
+              <a href="#servicio">Servicio</a>
+              <a href="#trabajo">Nuestro trabajo</a>
+            </div>
+
+            <div class="footerNote">
+              <p class="fine">
+                © <span id="year"></span> AeroGen. Diseño de demostración (one‑page).
+              </p>
+              <a class="toTop" href="#top">Volver arriba ↑</a>
+            </div>
+          </div>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- MODAL: Demo video -->
+  <div class="modal" id="demoModal" role="dialog" aria-modal="true" aria-labelledby="demoTitle" aria-hidden="true">
+    <div class="modalBackdrop" data-close-modal></div>
+    <div class="modalPanel" role="document">
+      <div class="modalHead">
+        <h3 id="demoTitle">Demo en video</h3>
+        <button class="iconBtn" aria-label="Cerrar" data-close-modal>✕</button>
+      </div>
+
+      <div class="modalBody">
+        <div class="videoFrame">
+          <!-- Reemplaza por tu video real o un embed propio -->
+          <video controls playsinline preload="metadata" poster="media/demo-poster.jpg">
+            <source src="media/Aerogeneradores urbanos - Flores eólicas @flowerturbines.mp4" type="video/mp4" />
+            
+          </video>
+        </div>
+        <p class="fine muted">
+         
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: Simulador simple -->
+  <div class="modal" id="calcModal" role="dialog" aria-modal="true" aria-labelledby="calcTitle" aria-hidden="true">
+    <div class="modalBackdrop" data-close-modal></div>
+    <div class="modalPanel" role="document">
+      <div class="modalHead">
+        <h3 id="calcTitle">Simulador rápido de cargas (demo)</h3>
+        <button class="iconBtn" aria-label="Cerrar" data-close-modal>✕</button>
+      </div>
+
+      <div class="modalBody">
+        <p class="muted">
+          Ajusta cargas típicas (W) para estimar uso relativo. No es cálculo eléctrico final; sirve para priorizar esenciales.
+        </p>
+
+        <div class="calcGrid">
+          <label class="calcRow">
+            <span>LED (W)</span>
+            <input type="number" min="0" value="10" data-watt />
+          </label>
+          <label class="calcRow">
+            <span>Radio (W)</span>
+            <input type="number" min="0" value="6" data-watt />
+          </label>
+          <label class="calcRow">
+            <span>Carga USB (W)</span>
+            <input type="number" min="0" value="10" data-watt />
+          </label>
+          <label class="calcRow">
+            <span>Ventilador (W)</span>
+            <input type="number" min="0" value="15" data-watt />
+          </label>
+        </div>
+
+        <div class="calcResult">
+          <div>
+            <strong>Total</strong>
+            <span id="wattTotal">0 W</span>
+          </div>
+          <div>
+            <strong>Comparación</strong>
+            <span id="wattHint" class="muted">—</span>
+          </div>
+        </div>
+
+        <div class="modalActions">
+          <button class="btn ghost" data-close-modal>Cerrar</button>
+          <button class="btn primary" id="calcBtn">Recalcular</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JS ligero (interacciones) -->
+  <script>
+    // Año footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Menú móvil
+    const toggle = document.querySelector('.navToggle');
+    const menu = document.getElementById('navMenu');
+    toggle?.addEventListener('click', () => {
+      const expanded = toggle.getAttribute('aria-expanded') === 'true';
+      toggle.setAttribute('aria-expanded', String(!expanded));
+      document.body.classList.toggle('menuOpen', !expanded);
+    });
+
+    // Cerrar menú al seleccionar link
+    document.querySelectorAll('.navLink, .navCta').forEach(a => {
+      a.addEventListener('click', () => {
+        if (document.body.classList.contains('menuOpen')) {
+          document.body.classList.remove('menuOpen');
+          toggle.setAttribute('aria-expanded', 'false');
+        }
+      });
+    });
+
+    // Scroll spy simple
+    const links = Array.from(document.querySelectorAll('.navMenu a[href^="#"]'));
+    const sections = links.map(l => document.querySelector(l.getAttribute('href'))).filter(Boolean);
+
+    const spy = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          links.forEach(l => l.classList.remove('active'));
+          const id = "#" + e.target.id;
+          const active = links.find(l => l.getAttribute('href') === id);
+          active?.classList.add('active');
+        }
+      });
+    }, { rootMargin: "-45% 0px -50% 0px", threshold: 0.01 });
+
+    sections.forEach(s => spy.observe(s));
+
+    // Scroll reveal
+    const revealEls = document.querySelectorAll('.reveal');
+    const revealObs = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('in');
+          revealObs.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    revealEls.forEach(el => revealObs.observe(el));
+
+    // Contadores
+    const countEls = document.querySelectorAll('[data-count]');
+    const countObs = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (!e.isIntersecting) return;
+        const el = e.target;
+        const end = Number(el.getAttribute('data-count') || 0);
+        const isBig = end >= 1000;
+        const duration = 900;
+        const startTime = performance.now();
+
+        const tick = (t) => {
+          const p = Math.min((t - startTime) / duration, 1);
+          const val = Math.round(end * (0.15 + 0.85 * p)); // arranque suave
+          el.textContent = isBig ? val.toLocaleString('es-MX') : String(val);
+          if (p < 1) requestAnimationFrame(tick);
+        };
+        requestAnimationFrame(tick);
+        countObs.unobserve(el);
+      });
+    }, { threshold: 0.35 });
+
+    countEls.forEach(el => countObs.observe(el));
+
+    // Modal genérico
+    function openModal(id) {
+      const m = document.getElementById(id);
+      if (!m) return;
+      m.setAttribute('aria-hidden', 'false');
+      document.body.classList.add('modalOpen');
+    }
+    function closeModal(modal) {
+      modal.setAttribute('aria-hidden', 'true');
+      document.body.classList.remove('modalOpen');
+      // Pausar videos si existen
+      modal.querySelectorAll('video').forEach(v => { try { v.pause(); } catch(e) {} });
+    }
+
+    document.querySelectorAll('[data-open-modal]').forEach(btn => {
+      btn.addEventListener('click', () => openModal(btn.getAttribute('data-open-modal')));
+    });
+
+    document.querySelectorAll('.modal').forEach(modal => {
+      modal.addEventListener('click', (e) => {
+        if (e.target.matches('[data-close-modal]')) closeModal(modal);
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && modal.getAttribute('aria-hidden') === 'false') closeModal(modal);
+      });
+    });
+
+    // Simulador (demo)
+    const wattInputs = Array.from(document.querySelectorAll('#calcModal [data-watt]'));
+    const wattTotal = document.getElementById('wattTotal');
+    const wattHint = document.getElementById('wattHint');
+    const calcBtn = document.getElementById('calcBtn');
+
+    function computeWatts() {
+      const total = wattInputs.reduce((acc, i) => acc + (Number(i.value) || 0), 0);
+      wattTotal.textContent = total + " W";
+      if (total <= 20) wattHint.textContent = "Carga ligera (prioridad alta en emergencias).";
+      else if (total <= 50) wattHint.textContent = "Carga moderada (enfoca esenciales).";
+      else wattHint.textContent = "Carga alta: considera batería de respaldo / priorización.";
+    }
+    calcBtn?.addEventListener('click', computeWatts);
+    wattInputs.forEach(i => i.addEventListener('input', computeWatts));
+    computeWatts();
+  </script>
+</body>
+</html>
